@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TrippBuddy v1.0</string>
+    <string-array name="trip_activities">
+        <item>Sightseeing</item>
+        <item>Hiking</item>
+        <item>Dining</item>
+        <item>Museum Tours</item>
+        <item>Cage diving</item>
+        <item>Bungee jumping</item>
+    </string-array>
+</resources>
